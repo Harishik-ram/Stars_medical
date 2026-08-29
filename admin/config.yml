@@ -3,11 +3,11 @@ backend:
   repo: Harishik-ram/Stars_medical
   branch: main
 
-site_url: https://harishik-ram.github.io/Stars_medical
-display_url: https://harishik-ram.github.io/Stars_medical
+site_url: https://starstraining.in
+display_url: https://starstraining.in
 
 media_folder: assets/blog
-public_folder: /Stars_medical/assets/blog
+public_folder: /assets/blog
 
 slug:
   encoding: ascii

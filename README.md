@@ -65,7 +65,7 @@ triggers the Pages rebuild (~1 minute). Sign-in options:
    Worker, create a GitHub OAuth app, then add `base_url: <worker-url>` under
    `backend:` in `admin/config.yml`.
 
-Note: image paths in posts are stored as `/Stars_medical/assets/blog/...` (the
+Note: image paths in posts are stored as `/assets/blog/...` (the
 GitHub Pages project path). If a custom domain is added later, set `baseurl: ""`
 in `_config.yml`, change `public_folder` in `admin/config.yml`, and fix the paths
 in old posts.
