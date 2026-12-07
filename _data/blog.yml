@@ -1,0 +1,24 @@
+seo:
+  title: "Blog | STARS Training Academy"
+  description: "News, training camps, life-saving tips and stories from STARS Training Academy. Hands-on emergency training in Bengaluru."
+  share_title: "Blog | STARS Training Academy"
+  share_description: "News, training camps, life-saving tips and stories from STARS Training Academy."
+  image: ""
+hero:
+  breadcrumb: "Blog"
+  title: "Stories, camps and *life-saving know-how.*"
+  lead: "Updates from our training camps, awareness drives and practical guides on emergency readiness, written by the STARS team."
+listing:
+  read_more: "Read more"
+  empty_title: "Posts are on the way."
+  empty_text: "We're preparing our first stories. Check back soon."
+  back_label: "Back to all posts"
+cta:
+  title: "Ready to train with STARS?"
+  text: "Bring hands-on emergency training to your campus, clinic or workplace."
+  primary_button:
+    label: "Request training"
+    url: "/contact.html"
+  secondary_button:
+    label: "See all programmes"
+    url: "/programmes.html"

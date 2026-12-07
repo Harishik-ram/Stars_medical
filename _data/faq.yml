@@ -1,0 +1,30 @@
+seo:
+  title: "FAQ | STARS Training Academy"
+  description: "Answers to common questions about STARS Training Academy: on-campus delivery, programmes, course durations, certificate validity, who can attend and how to book."
+  share_title: "Frequently Asked Questions | STARS Training Academy"
+  share_description: "Everything institutions ask before booking emergency training with STARS."
+  image: /assets/page1_img1.webp
+hero:
+  breadcrumb: "FAQ"
+  title: "Questions, *answered.*"
+  lead: "Everything institutions ask before booking emergency training with STARS."
+intro:
+  eyebrow: "Still unsure?"
+  title: "We're happy to help you choose."
+  text: "Not sure which programme fits your learners or how on-campus delivery works? Start here, then reach out and we'll shape a plan."
+  button:
+    label: "Talk to our team"
+    url: "/contact.html"
+questions:
+  - question: "Do you conduct training on our campus?"
+    answer: "Yes. Our trainers come to your institution with industry-grade mannequins and equipment, so there's no travel or coordination burden on your side. We adapt to your academic calendar, shift patterns and available spaces."
+  - question: "Which programmes and certifications do you offer?"
+    answer: "Two tracks: **STARS Certified** courses (First Aid, First Responder, BLS & BCLS, PALS, Newborn Care and more) and **American Heart Association** courses (BLS, ACLS)."
+  - question: "How long do the courses run?"
+    answer: "It varies by programme, from a focused **6-hour** session (e.g. First-Aid Advanced, BLS, BECLS) up to **2–3 day** intensives (e.g. ACLS, PALS, Emergency Nurse Life Support). We'll confirm exact duration when we build your plan."
+  - question: "How long are the certificates valid?"
+    answer: "STARS Certified certificates are valid for **5 years**. American Heart Association certificates are valid for **2 years**."
+  - question: "Who are these programmes for?"
+    answer: "Nursing and medical college students, doctors, nurses and paramedics, hospital and corporate teams, schools, and community groups. Courses are mapped to INC, IMC and AHA expectations and to each semester's learning stage."
+  - question: "How do we book training for our institution?"
+    answer: "Send us the programme, participant group and preferred dates using the enquiry form, or reach us on WhatsApp, call or email. Our team will get back to you to finalise the schedule."

@@ -1,0 +1,12 @@
+name = "stars-admin-login"
+main = "src/index.js"
+compatibility_date = "2026-11-01"
+
+[vars]
+# Sites allowed to receive the login key. Add http://localhost:4000 only while testing.
+ALLOWED_ORIGINS = "https://starstraining.in"
+
+# Locks out a visitor for 15 minutes after 5 wrong passwords.
+[[kv_namespaces]]
+binding = "LOGIN_ATTEMPTS"
+id = "7fdd1da6a24648bfaee1dd6fca591620"

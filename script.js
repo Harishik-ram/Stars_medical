@@ -57,6 +57,8 @@ const counterObserver = new IntersectionObserver(entries => {
     if (!entry.isIntersecting) return;
     const element = entry.target;
     const target = Number(element.dataset.counter);
+    const finalText = element.textContent;
+    if (!element.dataset.counter || !Number.isFinite(target)) { counterObserver.unobserve(element); return; }
     const duration = 1000;
     const start = performance.now();
     const tick = now => {
@@ -65,6 +67,7 @@ const counterObserver = new IntersectionObserver(entries => {
       const value = Math.round(target * eased);
       element.textContent = target >= 1000 ? `${value.toLocaleString('en-IN')}+` : `${value}+`;
       if (progress < 1) requestAnimationFrame(tick);
+      else element.textContent = finalText;
     };
     requestAnimationFrame(tick);
     counterObserver.unobserve(element);
@@ -89,7 +92,7 @@ document.querySelector('[data-contact-form]')?.addEventListener('submit', event 
     'Message:',
     data.get('message') || 'No additional message.'
   ].join('\n');
-  window.location.href = `mailto:starshealthcareacademy@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+  window.location.href = `mailto:${form.dataset.email || 'starshealthcareacademy@gmail.com'}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
 });
 
-document.querySelector('[data-year]').textContent = new Date().getFullYear();
+document.querySelectorAll('[data-year]').forEach(el => { el.textContent = new Date().getFullYear(); });

@@ -1,0 +1,101 @@
+seo:
+  title: "Partners & Institutions | STARS Training Academy"
+  description: "STARS Training Academy partners with 150+ nursing colleges, 20+ medical colleges and 50+ clinics to deliver mandatory and value-added emergency training at scale."
+  share_title: "Partners & Institutions | STARS Training Academy"
+  share_description: "Built for institutions that take readiness seriously."
+  image: /assets/page6_img1.webp
+hero:
+  breadcrumb: "Partners"
+  title: "Built for institutions that take *readiness seriously.*"
+  lead: "We work with nursing, medical and educational institutions to deliver mandatory and value-added emergency training at scale."
+institutions:
+  eyebrow: "Trusted partners"
+  title: "Trusted across campuses and clinics."
+  text: "From first-year students to practising professionals, STARS delivers structured emergency training that institutions can rely on year after year."
+  tally:
+    - value: "150+"
+      label: "Nursing colleges"
+    - value: "50+"
+      label: "Dental clinics"
+    - value: "20+"
+      label: "Medical colleges"
+  partners:
+    - logo: /assets/clients/columbia-group.jpeg
+      name: "Columbia Group of Institutions"
+    - logo: /assets/clients/brite-college-of-nursing.jpeg
+      name: "Brite College of Nursing"
+    - logo: /assets/clients/ambedkar-college-of-nursing.jpeg
+      name: "Dr. B. R. Ambedkar Institute of Nursing"
+    - logo: /assets/clients/bgs-global-institute.jpeg
+      name: "BGS Global Institute of Nursing Science"
+    - logo: /assets/clients/bangalore-college-of-nursing.jpeg
+      name: "Bangalore College of Nursing"
+    - logo: /assets/clients/sb-group.jpeg
+      name: "SB Group of Institutions"
+    - logo: /assets/clients/gayathri-educational-academy.jpeg
+      name: "Gayathri Educational Academy"
+    - logo: /assets/clients/sapthagiri-institute.jpeg
+      name: "Sapthagiri Institute of Medical Science"
+    - logo: /assets/clients/krupanidhi-group.jpeg
+      name: "Krupanidhi College of Nursing"
+    - logo: /assets/clients/harsha-institutions.jpeg
+      name: "Harsha Institutions"
+    - logo: /assets/clients/sushrutha-college-of-nursing.jpeg
+      name: "Sushrutha College of Nursing"
+    - logo: /assets/clients/rmss-institute-hulkoti.jpeg
+      name: "RMSS Institute of Nursing Science"
+    - logo: /assets/clients/iiitb.jpeg
+      name: "IIIT Bangalore"
+corporate:
+  eyebrow: "Corporate & organisation partners"
+  title: "Beyond campuses: workplaces, forces and communities."
+  text: "STARS also trains corporate teams, hospitality staff, uniformed services and community organisations in life-saving emergency response."
+  partners:
+    - logo: /assets/clients/titan-company.jpeg
+      name: "Titan Company"
+    - logo: /assets/clients/apotex.jpeg
+      name: "Apotex"
+    - logo: /assets/clients/radisson-blu.jpeg
+      name: "Radisson Blu"
+    - logo: /assets/clients/apl-apollo.jpeg
+      name: "APL Apollo Piping Systems"
+    - logo: /assets/clients/karnataka-police-academy.jpeg
+      name: "Karnataka Police Academy"
+    - logo: /assets/clients/ncc.jpeg
+      name: "National Cadet Corps (NCC)"
+    - logo: /assets/clients/bharat-scouts-guides.jpeg
+      name: "The Bharat Scouts & Guides"
+    - logo: /assets/clients/kangaroo-care.jpeg
+      name: "Kangaroo Care"
+    - logo: /assets/clients/swaasthya-hospitals.jpeg
+      name: "Swaasthya Hospitals"
+    - logo: /assets/clients/kosmoderma.jpeg
+      name: "Kosmoderma"
+    - logo: /assets/clients/sculpt-aesthetics.jpeg
+      name: "Sculpt Aesthetics"
+    - logo: /assets/clients/confident-dental-care.jpeg
+      name: "Confident Dental Care"
+    - logo: /assets/clients/golds-gym.jpeg
+      name: "Gold's Gym"
+    - logo: /assets/clients/reign-mma.jpeg
+      name: "Reign MMA"
+    - logo: /assets/clients/black-thunder.jpeg
+      name: "Black Thunder"
+    - logo: /assets/clients/big-rock-dirtpark.jpeg
+      name: "Big Rock Dirtpark"
+    - logo: /assets/clients/auto-tech-projects.jpeg
+      name: "Auto-Tech Projects"
+    - logo: /assets/clients/power-spack.jpeg
+      name: "Power Spack"
+group_photo:
+  image: /assets/page6_img1.webp
+  image_alt: "STARS Training Academy team and learners"
+cta:
+  title: "Add your institution to the list."
+  text: "Partner with STARS to make emergency readiness part of your campus culture."
+  primary_button:
+    label: "Become a partner"
+    url: "/contact.html"
+  secondary_button:
+    label: "See all programmes"
+    url: "/programmes.html"

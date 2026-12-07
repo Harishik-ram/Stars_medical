@@ -1,0 +1,7 @@
+    <section class="page-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a><span>/</span> {{ include.hero.breadcrumb | escape }}</nav>
+        <h1>{% include hl.html text=include.hero.title %}</h1>
+        <p class="page-lead">{{ include.hero.lead | escape }}</p>
+      </div>
+    </section>

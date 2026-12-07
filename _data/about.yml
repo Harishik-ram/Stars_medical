@@ -1,0 +1,41 @@
+seo:
+  title: "About STARS Training Academy | Emergency Training in Bengaluru"
+  description: "STARS Training Academy is a professional emergency-training team delivering evidence-based, simulation-led life-saving skills to institutions and communities across Bengaluru."
+  share_title: "About STARS Training Academy"
+  share_description: "A professional training team bringing life-saving knowledge directly to the people who need it."
+  image: /assets/page3_img1.webp
+hero:
+  breadcrumb: "About"
+  title: "Life-saving skill, *delivered where it's needed.*"
+  lead: "STARS Training Academy is a professional training team helping students, healthcare workers and communities respond with confidence when every second counts."
+who:
+  eyebrow: "Who we are"
+  title: "Training that turns knowledge into decisive action."
+  body: |
+    STARS Training Academy is a professional training team committed to helping people respond effectively to emergencies. Every programme combines evidence-based instruction, practical demonstrations and realistic simulation.
+
+    From nursing and medical colleges to hospitals, corporate teams, schools and community groups, we bring life-saving knowledge directly to the people who need it.
+  link_label: "Find the right course"
+  link_url: "/programmes.html"
+learn:
+  image_main: /assets/page3_img1.webp
+  image_main_alt: "Nursing students participating in emergency skills training"
+  image_inset: /assets/page4_img1.webp
+  image_inset_alt: "Students practising chest compressions on mannequins"
+  eyebrow: "Learn by doing"
+  title: "Confidence is built in the moment of practice."
+  text: "Participants do more than watch. They assess, communicate, perform skills, receive instructor feedback and repeat until the response becomes clear and confident."
+  checklist:
+    - "Scenario-based learning"
+    - "Hands-on skill stations"
+    - "Expert instructor feedback"
+    - "Institution-focused delivery"
+cta:
+  title: "Ready to build a confident, prepared campus?"
+  text: "Explore our programmes or tell us what your institution needs, and we'll shape the right plan."
+  primary_button:
+    label: "Request training"
+    url: "/contact.html"
+  secondary_button:
+    label: "See all programmes"
+    url: "/programmes.html"

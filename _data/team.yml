@@ -1,0 +1,74 @@
+seo:
+  title: "Our Team & Faculty | STARS Training Academy"
+  description: "Meet the STARS Training Academy leadership and faculty: experienced instructors across nursing, critical care, EMS, disaster response and medical education."
+  share_title: "Our Team & Faculty | STARS Training Academy"
+  share_description: "Led by Mr. Shashi Kumara H S, a Florence Nightingale Awardee and AHA Master Trainer, with faculty spanning decades of clinical experience."
+  image: /assets/page5_img1.webp
+hero:
+  breadcrumb: "Team"
+  title: "The people behind *every confident response.*"
+  lead: "Experience across nursing, critical care, EMS, disaster response and medical education, guiding every STARS programme."
+founder:
+  photo: /assets/page5_img1.webp
+  photo_alt: "Shashi Kumara H S, Founder and CEO"
+  eyebrow: "Leadership"
+  name: "Mr. Shashi Kumara H S"
+  role: "Founder & CEO · M.Sc, Medical Surgical Nursing"
+  awards:
+    - "Florence Nightingale Awardee"
+    - "AHA Master Trainer"
+  bio: "Shashi has mentored more than 100,000 learners and conducted over 5,000 trainings. His mission is to bring realistic emergency simulation to campuses across India and shape a generation of confident lifesavers."
+  quote: "Training today for a safer tomorrow."
+faculty:
+  eyebrow: "The faculty"
+  title: "Experience across nursing, critical care, EMS and education."
+  members:
+    - photo: /assets/page5_img2.webp
+      name: "Dr. Prasanna Kumar"
+      role: "Executive Director"
+      experience: "40+ years"
+    - photo: /assets/dr-pramodh.jpg
+      name: "Dr. Pramodh R K"
+      role: "Executive Director · Disaster, EMS & critical-care protocols"
+      experience: "25+ years"
+    - photo: /assets/page5_img10.webp
+      name: "Dr. I Clement"
+      role: "Executive Director · Nursing researcher and author"
+      experience: "25+ years"
+    - photo: /assets/page5_img7.webp
+      name: "Dr. Priyamvada B"
+      role: "Senior Program Manager"
+      experience: "20+ years"
+    - photo: /assets/page5_img3.webp
+      name: "Dr. Nagarjun K P"
+      role: "Director · National-level first-aid instructor"
+      experience: "15+ years"
+    - photo: /assets/page5_img4.webp
+      name: "Mr. Ravi Kumara S K"
+      role: "COO & Co-Founder · AHA instructor"
+      experience: "15+ years"
+    - photo: /assets/page5_img11.webp
+      name: "Mr. Chandrashekara"
+      role: "Chief Financial Officer & Co-Founder"
+      experience: "15+ years"
+    - photo: /assets/page5_img6.webp
+      name: "Mr. Manohar"
+      role: "Senior EMS Instructor"
+      experience: "15+ years"
+    - photo: /assets/page5_img5.webp
+      name: "Ms. Anjum Ibrahim"
+      role: "Senior EMS Instructor"
+      experience: "18+ years"
+    - photo: /assets/page5_img8.webp
+      name: "Mr. Vivek A"
+      role: "Administrative Officer & Co-Founder"
+      experience: "2+ years"
+cta:
+  title: "Train with instructors who've done it for real."
+  text: "Bring this depth of experience to your institution's next training programme."
+  primary_button:
+    label: "Request training"
+    url: "/contact.html"
+  secondary_button:
+    label: "See all programmes"
+    url: "/programmes.html"

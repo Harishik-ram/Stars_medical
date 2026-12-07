@@ -1,0 +1,13 @@
+cards:
+  - icon: "✦"
+    title: "Curated courses"
+    text: "Programmes designed around INC, IMC and AHA expectations and real-world clinical needs."
+  - icon: "⌂"
+    title: "On-campus training"
+    text: "Our trainers come to your institution, reducing travel, disruption and coordination effort."
+  - icon: "◎"
+    title: "Real simulation"
+    text: "Industry-grade mannequins and scenario practice help participants build muscle memory."
+  - icon: "◷"
+    title: "Flexible scheduling"
+    text: "Training plans adapt to academic calendars, shift patterns and institutional priorities."

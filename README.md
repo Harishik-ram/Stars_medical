@@ -32,46 +32,41 @@ update it in every page.
 - Each page has its own `<title>` + meta description for SEO; `LocalBusiness`,
   `EducationalOrganization` and `FAQPage` structured data are included (JSON-LD)
 
+## How content works
+
+Every page is a template. The words, photos and lists live in `_data/*.yml`
+(one file per page, plus `site.yml` for phones, email, address, menu and footer).
+GitHub Pages builds the site with Jekyll on every push to `main` (about a minute).
+
+In headlines, words wrapped in `*stars*` are shown in red.
+
 ## Preview
 
+Needs Jekyll 3.10 (the version GitHub Pages uses):
+
 ```bash
-python3 -m http.server 8090
+jekyll serve --host 127.0.0.1 --port 4000
 ```
 
-Then open `http://localhost:8090`.
+Then open `http://127.0.0.1:4000`. The admin panel is at `/admin/`; on a local
+address it offers "Work with Local Repository" so you can try the forms without logging in.
 
-## Publish
+## Admin panel
 
-Upload the whole folder to any static host (Netlify, GitHub Pages, Cloudflare Pages).
-No build step. Before going live, set the canonical URL: uncomment and fill the
-`<link rel="canonical">` line in each page's `<head>` with your real domain.
+The client edits the whole site at `<site-url>/admin/` (Sveltia CMS, forms defined in
+`admin/config.yml`). Publishing commits straight to `main`, which triggers the rebuild.
 
-## Blog & admin panel
+- **Website Pages:** one form per page.
+- **Site Settings:** contact details, menu, footer, social links.
+- **Blog Posts:** markdown files in `_posts/`, shown at `/blog/<slug>/`.
+- **Extra Pages:** new pages in `_custom_pages/`, shown at `/<slug>/`. Add them to the menu in Site Settings.
+- Uploaded images go to `assets/uploads/`.
 
-Blog posts are markdown files in `_posts/` (named `YYYY-MM-DD-slug.md` with YAML
-frontmatter: `title`, `date`, optional `cover` and `description`). GitHub Pages'
-built-in Jekyll build renders each one at `/blog/<slug>/` using `_layouts/post.html`,
-and `blog.html` lists them — no local build tooling needed; just push to `main`.
-
-The client edits posts at `<site-url>/admin/` (Sveltia CMS, config in
-`admin/config.yml`). Publishing from the CMS commits straight to `main`, which
-triggers the Pages rebuild (~1 minute). Sign-in options:
-
-1. **Personal access token** (quick start): the client needs a GitHub account with
-   write access to this repo, and a fine-grained PAT (Contents: read/write). Paste
-   it once on the /admin sign-in screen.
-2. **"Sign in with GitHub" button** (nicer): deploy the free
-   [sveltia-cms-auth](https://github.com/sveltia/sveltia-cms-auth) Cloudflare
-   Worker, create a GitHub OAuth app, then add `base_url: <worker-url>` under
-   `backend:` in `admin/config.yml`.
-
-Note: image paths in posts are stored as `/assets/blog/...` (the
-GitHub Pages project path). If a custom domain is added later, set `baseurl: ""`
-in `_config.yml`, change `public_folder` in `admin/config.yml`, and fix the paths
-in old posts.
+Login is email + password through a small Cloudflare Worker. Setup steps are in
+`auth-worker/README.md`.
 
 ## Contact form
 
-Backend-free — on submit it opens the visitor's email app with a pre-filled request to
-`starshealthcareacademy@gmail.com`. Connect a form service later for server-side capture.
-The floating WhatsApp button opens a chat to +91 99026 24108.
+Backend-free. On submit it opens the visitor's email app with a pre-filled request to
+the email address set in Site Settings. The floating WhatsApp button uses the WhatsApp
+number from Site Settings.

@@ -1,0 +1,116 @@
+seo:
+  title: "Gallery | STARS Training Academy"
+  description: "Photos from STARS Training Academy sessions: CPR, first aid, choking rescue, recovery position, bandaging and ambulance simulation training across campuses and institutions."
+  share_title: "Gallery | STARS Training Academy"
+  share_description: "Training in action: real sessions on real campuses."
+  image: /assets/gallery/stars-workshop-group.webp
+hero:
+  breadcrumb: "Gallery"
+  title: "Training in action, *frame by frame.*"
+  lead: "CPR, first aid, choking rescue, recovery position, bandaging and ambulance simulation, captured in real sessions across campuses, hospitals and workplaces."
+photos:
+  - image: /assets/gallery/cpr-coaching.webp
+    caption: "CPR coaching during an advanced workshop"
+    description: "STARS instructor coaching CPR technique during a workshop"
+    show_on_home: true
+  - image: /assets/gallery/nursing-students-cpr.webp
+    caption: "Nursing students practising chest compressions"
+    description: "Nursing students practising CPR on manikins"
+    show_on_home: true
+  - image: /assets/gallery/team-cpr-practice.webp
+    caption: "Team CPR practice at a corporate campus"
+    description: "Trainees practising chest compressions together"
+    show_on_home: true
+  - image: /assets/gallery/police-cpr-training.webp
+    caption: "CPR training for police personnel"
+    description: "Police trainee performing CPR on a manikin"
+    show_on_home: false
+  - image: /assets/gallery/bandaging-training.webp
+    caption: "Bandaging & sling technique session"
+    description: "Participants learning bandaging and sling technique"
+    show_on_home: true
+  - image: /assets/gallery/choking-first-aid.webp
+    caption: "Choking first-aid practice"
+    description: "Choking first-aid practice during a STARS session"
+    show_on_home: true
+  - image: /assets/gallery/head-bandage-demo.webp
+    caption: "Head bandaging demonstration"
+    description: "Head bandaging demonstration during first-aid training"
+    show_on_home: false
+  - image: /assets/gallery/instructor-session.webp
+    caption: "Instructor-led hands-on session"
+    description: "STARS instructor guiding a hands-on training session"
+    show_on_home: true
+  - image: /assets/gallery/hands-on-cpr.webp
+    caption: "Hands-on CPR on adult manikins"
+    description: "Hands-on CPR practice on a manikin"
+    show_on_home: true
+  - image: /assets/gallery/recovery-position.webp
+    caption: "Recovery position practice"
+    description: "Trainees practising the recovery position"
+    show_on_home: false
+  - image: /assets/gallery/sling-bandaging.webp
+    caption: "Arm-sling exercise after a bandaging drill"
+    description: "Trainees with arm slings after a bandaging exercise"
+    show_on_home: false
+  - image: /assets/gallery/stretcher-training.webp
+    caption: "Stretcher handling & casualty transport"
+    description: "Stretcher handling practice outdoors"
+    show_on_home: false
+  - image: /assets/gallery/ambulance-simulation.webp
+    caption: "Emergency simulation inside an ambulance"
+    description: "Emergency care simulation inside an ambulance"
+    show_on_home: false
+  - image: /assets/gallery/cpr-pairs-practice.webp
+    caption: "CPR practice in pairs"
+    description: "Trainees practising CPR in pairs"
+    show_on_home: false
+  - image: /assets/gallery/campus-training.webp
+    caption: "Campus classroom training session"
+    description: "Campus classroom training with CPR manikins"
+    show_on_home: false
+  - image: /assets/gallery/outdoor-cpr-practice.webp
+    caption: "Outdoor CPR practice"
+    description: "Outdoor CPR practice on a manikin"
+    show_on_home: false
+  - image: /assets/gallery/classroom-instructor.webp
+    caption: "Classroom demonstration with manikins"
+    description: "Instructor leading a classroom training session"
+    show_on_home: false
+  - image: /assets/gallery/hospital-simulation.webp
+    caption: "In-hospital emergency simulation"
+    description: "Emergency simulation training in a hospital"
+    show_on_home: false
+  - image: /assets/gallery/student-demo.webp
+    caption: "Student demonstrating first-aid technique"
+    description: "Student demonstrating first-aid technique in class"
+    show_on_home: false
+  - image: /assets/gallery/recovery-position-group.webp
+    caption: "Group recovery-position drill"
+    description: "Group practising the recovery position together"
+    show_on_home: false
+  - image: /assets/gallery/corporate-session.webp
+    caption: "Corporate first-aid training"
+    description: "Corporate first-aid training session"
+    show_on_home: false
+  - image: /assets/gallery/first-aid-workshop.webp
+    caption: "Advanced First-Aid & CPR workshop"
+    description: "Advanced first-aid and CPR workshop group"
+    show_on_home: false
+  - image: /assets/gallery/workshop-participants.webp
+    caption: "Workshop participants with training kits"
+    description: "Participants of an advanced first-aid and CPR workshop"
+    show_on_home: false
+  - image: /assets/gallery/stars-workshop-group.webp
+    caption: "Workshop group with the STARS team"
+    description: "Workshop participants with the STARS Training Academy team"
+    show_on_home: true
+cta:
+  title: "Want sessions like these on your campus?"
+  text: "Tell us the programme, participant group and preferred dates. Our team will shape the right plan for your institution."
+  primary_button:
+    label: "Request training"
+    url: "/contact.html"
+  secondary_button:
+    label: "See all programmes"
+    url: "/programmes.html"

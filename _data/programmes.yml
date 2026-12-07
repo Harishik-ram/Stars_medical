@@ -1,0 +1,75 @@
+seo:
+  title: "Programmes & Courses | STARS Training Academy Bengaluru"
+  description: "STARS Certified and American Heart Association courses: First Aid, BLS, ACLS, PALS, Newborn Care, Trauma Life Support and more, delivered on your campus."
+  share_title: "Programmes & Courses | STARS Training Academy"
+  share_description: "Academy-designed and AHA-associated life-saving courses for every stage of a healthcare career."
+  image: /assets/page1_img1.webp
+hero:
+  breadcrumb: "Programmes"
+  title: "Training for *every stage* of a healthcare career."
+  lead: "Explore academy-designed and AHA-associated courses, each mapped to real clinical needs and recognised standards."
+categories:
+  - tab_label: "STARS Certified"
+    notes:
+      - "Designed by STARS Training Academy"
+      - "Certificate validity: 5 years"
+    groups:
+      - title: "For the General Public: First Aid & CPR"
+        courses:
+          - name: "First-Aid Advanced"
+            audience: "1st semester B.Sc & GNM students"
+            duration: "6 hours"
+          - name: "First Responder (ERT)"
+            audience: "1st semester B.Sc students"
+            duration: "2 days"
+      - title: "For Medical Professionals: BLS, PALS, ENBC, FNBC & more"
+        courses:
+          - name: "Health Assessment"
+            audience: "2nd semester B.Sc & GNM students"
+            duration: "2 days"
+          - name: "BLS & BCLS"
+            audience: "3rd semester B.Sc & GNM students"
+            duration: "1 day"
+          - name: "Palliative Care"
+            audience: "4th semester B.Sc students"
+            duration: "1 day"
+          - name: "IMNCI"
+            audience: "4th semester B.Sc students"
+            duration: "1 day"
+          - name: "Essential Newborn Care (ENBC)"
+            audience: "5th semester B.Sc students"
+            duration: "1 day"
+          - name: "Facility Based Newborn Care (FNBC)"
+            audience: "5th semester B.Sc students"
+            duration: "1 day"
+          - name: "Pediatric Advanced Life Support (PALS)"
+            audience: "5th semester B.Sc students"
+            duration: "2 days"
+          - name: "SBA & Safe Delivery App"
+            audience: "6th & 7th semester B.Sc students"
+            duration: "2 days"
+          - name: "Pre-Hospital Trauma Life Support"
+            audience: "Healthcare professionals"
+            duration: "2 days"
+  - tab_label: "AHA"
+    notes:
+      - "Association with American Heart Association"
+      - "Certificate validity: 2 years"
+    groups:
+      - title: ""
+        courses:
+          - name: "Basic Life Support (BLS)"
+            audience: "All healthcare professionals"
+            duration: "6 hours"
+          - name: "Advanced Cardiovascular Life Support (ACLS)"
+            audience: "Healthcare professionals seeking advanced cardiac-care skills"
+            duration: "2 days"
+cta:
+  title: "Not sure which programme fits your learners?"
+  text: "Tell us the participant group and we'll recommend the right course and schedule."
+  primary_button:
+    label: "Talk to our team"
+    url: "/contact.html"
+  secondary_button:
+    label: "Read the FAQ"
+    url: "/faq.html"

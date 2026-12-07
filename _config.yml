@@ -1,6 +1,7 @@
-# Jekyll config — GitHub Pages builds this automatically on every push.
-# Blog posts live in _posts/ (created via /admin or by hand) and are
-# rendered with _layouts/post.html at /blog/<slug>/.
+# Jekyll config. GitHub Pages builds this automatically on every push.
+# All page content lives in _data/*.yml and is edited through /admin.
+# Blog posts live in _posts/ and are rendered at /blog/<slug>/.
+# Extra pages created in the admin live in _custom_pages/ and are rendered at /<slug>/.
 title: STARS Training Academy
 url: https://starstraining.in
 baseurl: ""
@@ -9,13 +10,25 @@ future: true
 
 permalink: /blog/:title/
 
+collections:
+  custom_pages:
+    output: true
+    permalink: /:name/
+
 defaults:
   - scope:
       path: ""
       type: posts
     values:
       layout: post
+  - scope:
+      path: ""
+      type: custom_pages
+    values:
+      layout: page
 
 exclude:
   - README.md
   - content.md
+  - auth-worker
+  - node_modules

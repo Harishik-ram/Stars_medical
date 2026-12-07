@@ -1,0 +1,19 @@
+{%- assign _cta = include.cta -%}
+{%- if _cta.title and _cta.title != "" %}
+    <section class="cta-band">
+      <div class="container cta-inner reveal">
+        <div>
+          <h2>{{ _cta.title | escape }}</h2>
+          <p>{{ _cta.text | escape }}</p>
+        </div>
+        <div class="cta-actions">
+          {%- if _cta.primary_button.label and _cta.primary_button.label != "" %}
+          <a class="button button-primary" href="{{ _cta.primary_button.url }}">{{ _cta.primary_button.label | escape }}</a>
+          {%- endif %}
+          {%- if _cta.secondary_button.label and _cta.secondary_button.label != "" %}
+          <a class="button button-secondary" href="{{ _cta.secondary_button.url }}">{{ _cta.secondary_button.label | escape }}</a>
+          {%- endif %}
+        </div>
+      </div>
+    </section>
+{%- endif %}

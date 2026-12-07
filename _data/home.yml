@@ -1,0 +1,111 @@
+seo:
+  title: "STARS Training Academy | Emergency & Life-Saving Skills Training in Bengaluru"
+  description: "Hands-on, simulation-led emergency, resuscitation and life-support training for students, healthcare professionals, institutions and communities in Bengaluru."
+  share_title: "STARS Training Academy | Emergency & Life-Saving Skills"
+  share_description: "Where emergency skills meet confidence. Practical, simulation-led life-saving training in Bengaluru."
+  image: /assets/page1_img1.webp
+  keywords: "CPR training Bengaluru, BLS ACLS training, first aid course, emergency training academy, resuscitation skills, life support training, AHA BLS Bangalore"
+hero:
+  eyebrow: "Survival Techniques and Resuscitation Skills"
+  title: "Where emergency skills *meet confidence.*"
+  lead: "Hands-on, simulation-led training that prepares students, healthcare professionals, institutions and communities to act when every second counts."
+  primary_button:
+    label: "Book on-campus training"
+    url: "/contact.html"
+  secondary_button:
+    label: "Explore programmes"
+    url: "/programmes.html"
+  credentials:
+    - "AHA aligned training site"
+    - "ISO 9001:2015"
+  image: /assets/page1_img1.webp
+  image_alt: "Instructor leading a hands-on CPR training session"
+  card_top:
+    value: "15+ years"
+    label: "Teaching life-saving skills"
+  card_bottom:
+    value: "4.9 ★"
+    label: "3,000+ reviews"
+stats:
+  - value: "100,000+"
+    label: "Individuals trained"
+  - value: "5,000+"
+    label: "Trainings conducted"
+  - value: "30,000+"
+    label: "Nurses & paramedics"
+  - value: "10,000+"
+    label: "Doctors trained"
+  - value: "60,000+"
+    label: "Public trained"
+  - value: "25+"
+    label: "MoUs signed"
+advantage:
+  eyebrow: "The STARS advantage"
+  title: "Training that turns knowledge into decisive action."
+  text: "Every programme combines evidence-based instruction, practical demonstration and realistic simulation, delivered directly to the people who need it."
+programmes:
+  eyebrow: "Our programmes"
+  title: "Choose training for every stage of a healthcare career."
+  text: "AHA-associated and academy-designed courses."
+  tracks:
+    - tag: "American Heart Association"
+      title: "AHA courses"
+      text: "Internationally recognised Basic Life Support (BLS) and Advanced Cardiovascular Life Support (ACLS) certification for advanced cardiac-care skills."
+      link_label: "View courses"
+      link_url: "/programmes.html"
+    - tag: "STARS Certified"
+      title: "Academy programmes"
+      text: "Eleven courses from First-Aid Advanced and First Responder to BLS, PALS and Pre-Hospital Trauma Life Support, mapped to each semester of nursing and medical study."
+      link_label: "View courses"
+      link_url: "/programmes.html"
+quote:
+  image: /assets/abdul_kalam.png
+  image_alt: "Dr. A. P. J. Abdul Kalam"
+  text: "In your entire lifetime, if you save even one life, your life as a human being will be successful."
+  author: "Dr. A. P. J. Abdul Kalam"
+gallery:
+  eyebrow: "Gallery"
+  title: "Training in action."
+  text: "Real sessions on real campuses: CPR, first aid, choking rescue, recovery position and ambulance simulation, taught hands-on."
+  link_label: "View full gallery"
+  link_url: "/gallery.html"
+clients:
+  eyebrow: "Our clients"
+  title: "Trusted by leading institutions."
+  text: "Nursing, medical and educational institutions across Karnataka rely on STARS for their emergency and life-support training."
+  logos:
+    - image: /assets/clients/columbia-group.jpeg
+      name: "Columbia Group of Institutions"
+    - image: /assets/clients/bangalore-college-of-nursing.jpeg
+      name: "Bangalore College of Nursing"
+    - image: /assets/clients/ambedkar-college-of-nursing.jpeg
+      name: "Dr. B. R. Ambedkar Institute of Nursing"
+    - image: /assets/clients/brite-college-of-nursing.jpeg
+      name: "Brite College of Nursing"
+    - image: /assets/clients/sb-group.jpeg
+      name: "SB Group of Institutions"
+    - image: /assets/clients/gayathri-educational-academy.jpeg
+      name: "Gayathri Educational Academy"
+    - image: /assets/clients/bgs-global-institute.jpeg
+      name: "BGS Global Institute of Nursing Sciences"
+    - image: /assets/clients/krupanidhi-group.jpeg
+      name: "Krupanidhi Group of Institutions"
+    - image: /assets/clients/harsha-institutions.jpeg
+      name: "Harsha Institutions"
+    - image: /assets/clients/sushrutha-college-of-nursing.jpeg
+      name: "Sushrutha College of Nursing"
+    - image: /assets/clients/sapthagiri-institute.jpeg
+      name: "Sapthagiri Institute of Medical Sciences"
+    - image: /assets/clients/rmss-institute-hulkoti.jpeg
+      name: "RMSS Institute of Nursing Sciences, Hulkoti"
+  link_label: "See all our partners"
+  link_url: "/partners.html"
+cta:
+  title: "Bring life-saving training to your campus."
+  text: "Tell us the programme, participant group and preferred dates. Our team will shape the right plan for your institution."
+  primary_button:
+    label: "Request training"
+    url: "/contact.html"
+  secondary_button:
+    label: "See all programmes"
+    url: "/programmes.html"

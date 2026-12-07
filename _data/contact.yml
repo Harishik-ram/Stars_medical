@@ -1,0 +1,33 @@
+seo:
+  title: "Contact & Request Training | STARS Training Academy Bengaluru"
+  description: "Request on-campus emergency training for your institution. Call +91 99026 24108, WhatsApp us, or send an enquiry. Head office in Manjunatha Nagar, Bengaluru 560073."
+  share_title: "Contact & Request Training | STARS Training Academy"
+  share_description: "Plan practical emergency training for your institution. Tell us the programme, participant group and preferred dates."
+  image: /assets/page1_img1.webp
+hero:
+  breadcrumb: "Contact"
+  title: "Plan training for *your institution.*"
+  lead: "Tell us the programme, participant group and preferred dates. Our team will contact you to shape the right training plan."
+intro:
+  eyebrow: "Bring STARS to your campus"
+  title: "Let's get your team prepared."
+  text: "Reach us on WhatsApp, call, or send the form, whichever is easiest. We usually respond within a working day."
+  email_label: "Email"
+form:
+  name_label: "Full name"
+  institution_label: "Institution"
+  phone_label: "Phone"
+  email_label: "Email"
+  programme_label: "Programme of interest"
+  programme_placeholder: "Select a programme"
+  programme_options:
+    - "First Aid / First Responder"
+    - "BLS / BCLS / BECLS"
+    - "ACLS / PALS"
+    - "Newborn / Maternal Care"
+    - "Trauma / Emergency Nursing"
+    - "Custom institutional programme"
+  message_label: "Message"
+  message_placeholder: "Number of learners, preferred dates and location"
+  button_label: "Prepare email request"
+  note: "This static website opens your email application with the completed request. No form data is stored."

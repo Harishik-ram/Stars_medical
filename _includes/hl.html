@@ -1,0 +1,6 @@
+{%- comment -%}Prints a headline. Words wrapped in *stars* become the red highlighted part.{%- endcomment -%}
+{%- assign _parts = include.text | escape | split: '*' -%}
+{%- for _part in _parts -%}
+  {%- assign _odd = forloop.index0 | modulo: 2 -%}
+  {%- if _odd == 1 -%}<em>{{ _part }}</em>{%- else -%}{{ _part }}{%- endif -%}
+{%- endfor -%}

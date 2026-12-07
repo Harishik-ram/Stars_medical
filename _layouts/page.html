@@ -1,0 +1,27 @@
+---
+layout: default
+---
+{%- comment -%}Layout for extra pages created in the admin panel (Extra Pages).{%- endcomment -%}
+  <main id="main">
+    <section class="page-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a><span>/</span> {{ page.title | truncate: 40 | escape }}</nav>
+        <h1>{% include hl.html text=page.title %}</h1>
+        {%- if page.description and page.description != "" %}
+        <p class="page-lead">{{ page.description | escape }}</p>
+        {%- endif %}
+      </div>
+    </section>
+
+    <article class="section post-section">
+      <div class="container post-container">
+        {%- if page.cover and page.cover != "" %}
+        <img class="post-cover" src="{{ page.cover }}" alt="{{ page.title | escape }}">
+        {%- endif %}
+        <div class="post-body">
+          {{ content }}
+        </div>
+      </div>
+    </article>
+{% include cta.html cta=site.data.blog.cta %}
+  </main>
