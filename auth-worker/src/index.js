@@ -29,7 +29,7 @@ const securityHeaders = {
   'Cache-Control': 'no-store',
   'X-Frame-Options': 'DENY',
   'X-Content-Type-Options': 'nosniff',
-  'Referrer-Policy': 'no-referrer',
+  'Referrer-Policy': 'same-origin',
   'Content-Security-Policy': "default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; form-action 'self'; frame-ancestors 'none'; base-uri 'none'",
 };
 
@@ -72,6 +72,23 @@ const successPage = (token, allowedOrigins) =>
       })();
     </script>`);
 
+/** Used when the email/password were typed on the admin page itself: report the problem back there and close. */
+const errorPage = (messageText, allowedOrigins) =>
+  page(`<h1>Could not sign in</h1><p>${escapeHtml(messageText)}</p>
+    <script>
+      (() => {
+        const allowed = ${JSON.stringify(allowedOrigins)};
+        const handshake = 'authorizing:${PROVIDER}';
+        const message = 'authorization:${PROVIDER}:error:' + JSON.stringify({ provider: '${PROVIDER}', error: ${JSON.stringify(messageText)} });
+        window.addEventListener('message', ({ data, origin }) => {
+          if (data !== handshake || !allowed.includes(origin)) return;
+          window.opener?.postMessage(message, origin);
+          setTimeout(() => window.close(), 150);
+        });
+        window.opener?.postMessage(handshake, '*');
+      })();
+    </script>`, 401);
+
 const fromBase64 = (text) => Uint8Array.from(atob(text), (ch) => ch.charCodeAt(0));
 
 /** Checks a password against a stored hash of the form pbkdf2$<iterations>$<salt>$<hash>. */
@@ -108,12 +125,19 @@ export default {
 
     if (request.method === 'POST' && url.pathname === '/login') {
       // Only accept the form when it was sent from this service's own page.
-      if (request.headers.get('Origin') !== url.origin) return loginForm('Please try again.');
+      // The form may come from two places only: this service's own page, or the
+      // admin page of one of our own sites (ALLOWED_ORIGINS). Anything else is refused.
+      const origin = request.headers.get('Origin');
+      const fetchSite = request.headers.get('Sec-Fetch-Site');
+      const fromAdminPage = allowedOrigins.includes(origin);
+      const fromOwnPage = fetchSite ? fetchSite === 'same-origin' : origin === url.origin;
+      if (!fromAdminPage && !fromOwnPage) return loginForm('Please try again.');
+      const fail = (text) => (fromAdminPage ? errorPage(text, allowedOrigins) : loginForm(text));
 
       const visitor = request.headers.get('CF-Connecting-IP') || 'unknown';
       const attemptsKey = `attempts:${visitor}`;
       const attempts = env.LOGIN_ATTEMPTS ? Number(await env.LOGIN_ATTEMPTS.get(attemptsKey)) || 0 : 0;
-      if (attempts >= MAX_ATTEMPTS) return loginForm('Too many wrong attempts. Please wait 15 minutes and try again.');
+      if (attempts >= MAX_ATTEMPTS) return fail('Too many wrong attempts. Please wait 15 minutes and try again.');
 
       const form = await request.formData();
       const email = String(form.get('email') || '').trim().toLowerCase();
@@ -125,7 +149,7 @@ export default {
       if (!emailOk || !passwordOk) {
         if (env.LOGIN_ATTEMPTS) await env.LOGIN_ATTEMPTS.put(attemptsKey, String(attempts + 1), { expirationTtl: LOCK_SECONDS });
         await sleep(800);
-        return loginForm('The email or password is not correct.');
+        return fail('The email or password is not correct.');
       }
 
       if (env.LOGIN_ATTEMPTS) await env.LOGIN_ATTEMPTS.delete(attemptsKey);

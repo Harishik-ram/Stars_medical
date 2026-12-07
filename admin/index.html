@@ -6,8 +6,122 @@
   <meta name="robots" content="noindex">
   <title>Website Admin | STARS Training Academy</title>
   <link rel="icon" href="../assets/stars-logo.png" type="image/png">
+  <style>
+    #stars-login { position: fixed; inset: 0; z-index: 99999; display: none; place-items: center; background: #f7f9f8; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color: #12313a; }
+    #stars-login.show { display: grid; }
+    #stars-login main { width: min(380px, calc(100vw - 48px)); padding: 28px; background: #fff; border: 1px solid #dfe7e8; border-radius: 16px; }
+    #stars-login img { display: block; width: 190px; max-width: 70%; margin: 0 auto 18px; }
+    #stars-login h1 { margin: 0 0 6px; font-size: 22px; text-align: center; }
+    #stars-login p { margin: 0 0 18px; font-size: 16px; color: #4b6168; text-align: center; }
+    #stars-login label { display: block; margin: 0 0 14px; font-size: 14px; font-weight: 600; }
+    #stars-login input { display: block; box-sizing: border-box; width: 100%; margin-top: 6px; padding: 12px; font-size: 16px; border: 1px solid #b9c7ca; border-radius: 10px; }
+    #stars-login button[type="submit"] { width: 100%; padding: 13px; font-size: 16px; font-weight: 700; color: #fff; background: #0b5366; border: 0; border-radius: 10px; cursor: pointer; }
+    #stars-login button[type="submit"]:disabled { opacity: .6; cursor: default; }
+    #stars-login .error { display: none; padding: 10px 12px; margin: 0 0 16px; font-size: 14px; color: #8a1c22; background: #fdecec; border: 1px solid #f3c2c5; border-radius: 10px; text-align: left; }
+    #stars-login .error.show { display: block; }
+    #stars-login .fallback { display: block; margin: 16px auto 0; padding: 0; font-size: 14px; color: #4b6168; background: none; border: 0; text-decoration: underline; cursor: pointer; }
+  </style>
 </head>
 <body>
+  <!-- Email + password sign-in. It sits on top of the editor's own sign-in screen. -->
+  <div id="stars-login" aria-live="polite">
+    <main>
+      <img src="../assets/stars-logo.png" alt="STARS Training Academy">
+      <h1>Website Admin</h1>
+      <p>Sign in to edit the website.</p>
+      <div class="error" role="alert" data-error></div>
+      <form data-form autocomplete="on">
+        <label>Email<input type="email" name="email" autocomplete="username" required></label>
+        <label>Password<input type="password" name="password" autocomplete="current-password" required></label>
+        <button type="submit" data-submit>Sign in</button>
+      </form>
+      <button type="button" class="fallback" data-fallback>Trouble signing in? Use the other sign-in screen</button>
+    </main>
+  </div>
+
   <script src="https://unpkg.com/@sveltia/cms/dist/sveltia-cms.js"></script>
+  <script>
+    (() => {
+      // The login service address. Keep this the same as base_url in config.yml.
+      const LOGIN_SERVICE = 'https://stars-admin-login.onlineringsize.workers.dev';
+      const isLocal = ['localhost', '127.0.0.1', '[::1]'].includes(location.hostname);
+      const preview = location.search.includes('preview-login');
+
+      const panel = document.getElementById('stars-login');
+      const form = panel.querySelector('[data-form]');
+      const errorBox = panel.querySelector('[data-error]');
+      const submitButton = panel.querySelector('[data-submit]');
+      let pending = null;       // the email + password waiting to be sent
+      let useFallback = false;  // true once the person chose the editor's own screen
+
+      // The editor's own sign-in button (hidden behind our panel).
+      const editorButton = () =>
+        [...document.querySelectorAll('button')].find((b) => !panel.contains(b) && /sign in with/i.test(b.textContent));
+
+      const showError = (text) => { errorBox.textContent = text; errorBox.classList.toggle('show', Boolean(text)); };
+      const setBusy = (busy) => { submitButton.disabled = busy; submitButton.textContent = busy ? 'Signing in...' : 'Sign in'; };
+
+      // Show our panel only while the editor is asking the person to sign in.
+      const refresh = () => {
+        const button = editorButton();
+        if (button && button.dataset.relabelled !== 'yes') {
+          button.dataset.relabelled = 'yes';
+          button.textContent = 'Sign in with email and password';
+        }
+        const wanted = Boolean(button) && !useFallback && (!isLocal || preview);
+        if (panel.classList.contains('show') && !wanted) setBusy(false);
+        panel.classList.toggle('show', wanted);
+      };
+      new MutationObserver(refresh).observe(document.documentElement, { childList: true, subtree: true });
+
+      // When the editor opens its sign-in window, send the typed email + password
+      // into that window instead of showing a second form there.
+      const openWindow = window.open.bind(window);
+      window.open = (address, name, features) => {
+        if (!pending || !String(address || '').startsWith(LOGIN_SERVICE)) return openWindow(address, name, features);
+        const details = pending;
+        pending = null;
+        const popup = openWindow('about:blank', 'stars-login-window', features || 'width=480,height=560');
+        const sender = document.createElement('form');
+        sender.method = 'post';
+        sender.action = LOGIN_SERVICE + '/login';
+        sender.target = 'stars-login-window';
+        sender.hidden = true;
+        Object.entries(details).forEach(([key, value]) => {
+          const input = document.createElement('input');
+          input.type = 'hidden'; input.name = key; input.value = value;
+          sender.append(input);
+        });
+        document.body.append(sender);
+        sender.submit();
+        sender.remove();
+        return popup;
+      };
+
+      form.addEventListener('submit', (event) => {
+        event.preventDefault();
+        const button = editorButton();
+        if (!button) return;
+        showError('');
+        setBusy(true);
+        pending = { email: form.email.value.trim(), password: form.password.value };
+        button.click();
+        // If nothing came back (for example the small window was blocked), let them try again.
+        setTimeout(() => { if (panel.classList.contains('show') && submitButton.disabled) { setBusy(false); showError('That did not go through. Please allow pop-ups for this site and try again.'); } }, 15000);
+      });
+
+      // The login service reports a wrong password (or a lock-out) with this message.
+      window.addEventListener('message', ({ data, origin }) => {
+        if (origin !== LOGIN_SERVICE || typeof data !== 'string' || !data.startsWith('authorization:github:error:')) return;
+        let text = 'The email or password is not correct.';
+        try { text = JSON.parse(data.slice('authorization:github:error:'.length)).error || text; } catch { /* keep the default text */ }
+        form.password.value = '';
+        setBusy(false);
+        showError(text);
+      });
+
+      panel.querySelector('[data-fallback]').addEventListener('click', () => { useFallback = true; refresh(); });
+    })();
+  </script>
 </body>
 </html>
