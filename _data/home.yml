@@ -3,7 +3,7 @@ seo:
   description: "Hands-on, simulation-led emergency, resuscitation and life-support training for students, healthcare professionals, institutions and communities in Bengaluru."
   share_title: "STARS Training Academy | Emergency & Life-Saving Skills"
   share_description: "Where emergency skills meet confidence. Practical, simulation-led life-saving training in Bengaluru."
-  image: /assets/page1_img1.webp
+  image: "/assets/page1_img1.webp"
   keywords: "CPR training Bengaluru, BLS ACLS training, first aid course, emergency training academy, resuscitation skills, life support training, AHA BLS Bangalore"
 hero:
   eyebrow: "Survival Techniques and Resuscitation Skills"
@@ -18,7 +18,7 @@ hero:
   credentials:
     - "AHA aligned training site"
     - "ISO 9001:2015"
-  image: /assets/page1_img1.webp
+  image: "/assets/page1_img1.webp"
   image_alt: "Instructor leading a hands-on CPR training session"
   card_top:
     value: "15+ years"
@@ -41,7 +41,7 @@ stats:
     label: "MoUs signed"
 advantage:
   eyebrow: "The STARS advantage"
-  title: "Training that turns knowledge into decisive action."
+  title: "Training that turns knowledge into decisive action and implementation"
   text: "Every programme combines evidence-based instruction, practical demonstration and realistic simulation, delivered directly to the people who need it."
 programmes:
   eyebrow: "Our programmes"
@@ -59,7 +59,7 @@ programmes:
       link_label: "View courses"
       link_url: "/programmes.html"
 quote:
-  image: /assets/abdul_kalam.png
+  image: "/assets/abdul_kalam.png"
   image_alt: "Dr. A. P. J. Abdul Kalam"
   text: "In your entire lifetime, if you save even one life, your life as a human being will be successful."
   author: "Dr. A. P. J. Abdul Kalam"
@@ -74,29 +74,29 @@ clients:
   title: "Trusted by leading institutions."
   text: "Nursing, medical and educational institutions across Karnataka rely on STARS for their emergency and life-support training."
   logos:
-    - image: /assets/clients/columbia-group.jpeg
+    - image: "/assets/clients/columbia-group.jpeg"
       name: "Columbia Group of Institutions"
-    - image: /assets/clients/bangalore-college-of-nursing.jpeg
+    - image: "/assets/clients/bangalore-college-of-nursing.jpeg"
       name: "Bangalore College of Nursing"
-    - image: /assets/clients/ambedkar-college-of-nursing.jpeg
+    - image: "/assets/clients/ambedkar-college-of-nursing.jpeg"
       name: "Dr. B. R. Ambedkar Institute of Nursing"
-    - image: /assets/clients/brite-college-of-nursing.jpeg
+    - image: "/assets/clients/brite-college-of-nursing.jpeg"
       name: "Brite College of Nursing"
-    - image: /assets/clients/sb-group.jpeg
+    - image: "/assets/clients/sb-group.jpeg"
       name: "SB Group of Institutions"
-    - image: /assets/clients/gayathri-educational-academy.jpeg
+    - image: "/assets/clients/gayathri-educational-academy.jpeg"
       name: "Gayathri Educational Academy"
-    - image: /assets/clients/bgs-global-institute.jpeg
+    - image: "/assets/clients/bgs-global-institute.jpeg"
       name: "BGS Global Institute of Nursing Sciences"
-    - image: /assets/clients/krupanidhi-group.jpeg
+    - image: "/assets/clients/krupanidhi-group.jpeg"
       name: "Krupanidhi Group of Institutions"
-    - image: /assets/clients/harsha-institutions.jpeg
+    - image: "/assets/clients/harsha-institutions.jpeg"
       name: "Harsha Institutions"
-    - image: /assets/clients/sushrutha-college-of-nursing.jpeg
+    - image: "/assets/clients/sushrutha-college-of-nursing.jpeg"
       name: "Sushrutha College of Nursing"
-    - image: /assets/clients/sapthagiri-institute.jpeg
+    - image: "/assets/clients/sapthagiri-institute.jpeg"
       name: "Sapthagiri Institute of Medical Sciences"
-    - image: /assets/clients/rmss-institute-hulkoti.jpeg
+    - image: "/assets/clients/rmss-institute-hulkoti.jpeg"
       name: "RMSS Institute of Nursing Sciences, Hulkoti"
   link_label: "See all our partners"
   link_url: "/partners.html"
