@@ -104,7 +104,7 @@
         if (!button) return;
         showError('');
         setBusy(true);
-        pending = { email: form.email.value.trim(), password: form.password.value };
+        pending = { email: form.email.value.trim(), password: form.password.value, via: 'admin' };
         button.click();
         // If nothing came back (for example the small window was blocked), let them try again.
         setTimeout(() => { if (panel.classList.contains('show') && submitButton.disabled) { setBusy(false); showError('That did not go through. Please allow pop-ups for this site and try again.'); } }, 15000);

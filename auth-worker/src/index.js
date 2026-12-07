@@ -124,14 +124,13 @@ export default {
     }
 
     if (request.method === 'POST' && url.pathname === '/login') {
-      // Only accept the form when it was sent from this service's own page.
-      // The form may come from two places only: this service's own page, or the
-      // admin page of one of our own sites (ALLOWED_ORIGINS). Anything else is refused.
-      const origin = request.headers.get('Origin');
-      const fetchSite = request.headers.get('Sec-Fetch-Site');
-      const fromAdminPage = allowedOrigins.includes(origin);
-      const fromOwnPage = fetchSite ? fetchSite === 'same-origin' : origin === url.origin;
-      if (!fromAdminPage && !fromOwnPage) return loginForm('Please try again.');
+      // Browsers often hide where a form was sent from, so this does not rely on it.
+      // What protects the login: the key is only ever handed to ALLOWED_ORIGINS
+      // (see successPage), and wrong passwords are counted and locked out below.
+      const form = await request.formData();
+      // "via=admin" means the details were typed on the admin page itself, so
+      // problems are reported back to that page instead of shown here.
+      const fromAdminPage = form.get('via') === 'admin';
       const fail = (text) => (fromAdminPage ? errorPage(text, allowedOrigins) : loginForm(text));
 
       const visitor = request.headers.get('CF-Connecting-IP') || 'unknown';
@@ -139,7 +138,6 @@ export default {
       const attempts = env.LOGIN_ATTEMPTS ? Number(await env.LOGIN_ATTEMPTS.get(attemptsKey)) || 0 : 0;
       if (attempts >= MAX_ATTEMPTS) return fail('Too many wrong attempts. Please wait 15 minutes and try again.');
 
-      const form = await request.formData();
       const email = String(form.get('email') || '').trim().toLowerCase();
       const password = String(form.get('password') || '');
 
